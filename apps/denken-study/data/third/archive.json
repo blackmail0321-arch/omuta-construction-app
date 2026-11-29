@@ -1574,6 +1574,81 @@
       "sha256": "9e5d5b8ff33fd69224a3ccbf2e30ca9b13f0eb7001827bb088a01f5fa6262f5a",
       "pages": 1,
       "verified": true
+    },
+    {
+      "url": "https://www.shiken.or.jp/chief/upload/20090906_ch_third_q01.pdf",
+      "label": "平成21年度第三種電気主任技術者試験 理論科目",
+      "year": 2009,
+      "stage": "primary",
+      "term": "annual",
+      "subject": "theory",
+      "kind": "question",
+      "foundOn": "https://www.shiken.or.jp/chief/third/qa/index_2.html",
+      "localFile": "assets/third/2009-annual-theory.pdf",
+      "bytes": 4819329,
+      "sha256": "3ba7c76b8504a63b9b33abb02493e0e3c49505e49a56555e24f336f40ef3226b",
+      "pages": 27,
+      "verified": true
+    },
+    {
+      "url": "https://www.shiken.or.jp/chief/upload/20090906_ch_third_q02.pdf",
+      "label": "平成21年度第三種電気主任技術者試験 電力科目",
+      "year": 2009,
+      "stage": "primary",
+      "term": "annual",
+      "subject": "power",
+      "kind": "question",
+      "foundOn": "https://www.shiken.or.jp/chief/third/qa/index_2.html",
+      "localFile": "assets/third/2009-annual-power.pdf",
+      "bytes": 3182636,
+      "sha256": "edf21e354e4ff6066b01e441f13b4b0fc175943c3aaeb592c9900ef616b1d881",
+      "pages": 22,
+      "verified": true
+    },
+    {
+      "url": "https://www.shiken.or.jp/chief/upload/20090906_ch_third_q03.pdf",
+      "label": "平成21年度第三種電気主任技術者試験 機械科目",
+      "year": 2009,
+      "stage": "primary",
+      "term": "annual",
+      "subject": "machine",
+      "kind": "question",
+      "foundOn": "https://www.shiken.or.jp/chief/third/qa/index_2.html",
+      "localFile": "assets/third/2009-annual-machine.pdf",
+      "bytes": 4984150,
+      "sha256": "377fcd13ba23279e3eb40d475d77e7848a6559be8a9341f5e188d48238bfbb1e",
+      "pages": 25,
+      "verified": true
+    },
+    {
+      "url": "https://www.shiken.or.jp/chief/upload/20090906_ch_third_q04.pdf",
+      "label": "平成21年度第三種電気主任技術者試験 法規科目",
+      "year": 2009,
+      "stage": "primary",
+      "term": "annual",
+      "subject": "law",
+      "kind": "question",
+      "foundOn": "https://www.shiken.or.jp/chief/third/qa/index_2.html",
+      "localFile": "assets/third/2009-annual-law.pdf",
+      "bytes": 3823308,
+      "sha256": "aa716fe747c010bcabe35ba4529db11aaedf341a4a9b178c45713d3f094d1e68",
+      "pages": 19,
+      "verified": true
+    },
+    {
+      "url": "https://www.shiken.or.jp/chief/upload/20090906_ch_third_a01.pdf",
+      "label": "平成21年度第三種電気主任技術者試験",
+      "year": 2009,
+      "stage": "primary",
+      "term": "annual",
+      "subject": null,
+      "kind": "answer",
+      "foundOn": "https://www.shiken.or.jp/chief/third/qa/index_2.html",
+      "localFile": "assets/third/2009-annual-answers.pdf",
+      "bytes": 31014,
+      "sha256": "f414289ff72322f80e1864928ac01606a9332eff4f4d09ab3cc2468969439c2a",
+      "pages": 1,
+      "verified": true
     }
   ],
   "questions": [
@@ -26269,15 +26344,21 @@
       "year": 2010,
       "status": "原本閲覧のみ・採点の形式は要確認",
       "reason": "Legacy paper scoring has not been verified"
+    },
+    {
+      "year": 2009,
+      "status": "原本閲覧のみ・採点の形式は要確認",
+      "reason": "Legacy paper scoring has not been verified"
     }
   ],
   "officialIndex": "https://www.shiken.or.jp/chief/third/qa/",
-  "checkedAt": "2026-11-28T12:12:55.231108+09:00",
+  "checkedAt": "2026-11-29T10:57:22.209829+09:00",
   "reusePolicy": {
     "url": "https://www.shiken.or.jp/chief/third/qa/",
     "purpose": "教育目的の利用・出典明記。原本を改変せず保管。"
   },
   "releaseYears": [
+    2009,
     2010,
     2011,
     2012,
