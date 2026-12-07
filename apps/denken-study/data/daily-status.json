@@ -1,7 +1,7 @@
 {
-  "lastDate": "2026-12-06",
+  "lastDate": "2026-12-07",
   "lastRun": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "firstYears": [],
     "thirdYears": []
   },
@@ -183,6 +183,11 @@
     },
     {
       "date": "2026-12-06",
+      "firstYears": [],
+      "thirdYears": []
+    },
+    {
+      "date": "2026-12-07",
       "firstYears": [],
       "thirdYears": []
     }
